@@ -1,11 +1,11 @@
 # Rego in JavaScript — desk round entry
 
-[![make.fun](https://img.shields.io/badge/make.fun-competition-blue)](https://make.fun/bounty/desk-spec-rego-20261218)
-[![campaign](https://img.shields.io/badge/campaign-spec--rego-green)](https://make.fun/bounty/desk-spec-rego-20261218)
-[![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+![make.fun](https://make.fun/badge/desk-spec-rego-20261218.svg)
+![rank](https://make.fun/badge/desk-spec-rego-20261218/linjiangyu52-coder/desk-rego-20261218-p619/rank.svg)
+![reward](https://make.fun/badge/desk-spec-rego-20261218/linjiangyu52-coder/desk-rego-20261218-p619/reward.svg)
 
 Entry for the make.fun competition "Rego in JavaScript desk round:
-Friday 18 December 2026" (`desk-spec-rego-20261218`).
+Friday 18 December 2026" — see https://make.fun/bounty/desk-spec-rego-20261218
 
 The entry is one file, `DESK.json`, naming the `spec-rego` campaign:
 the campaign rebuilds Rego, the policy language of the Open Policy
